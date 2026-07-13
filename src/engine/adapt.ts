@@ -1,0 +1,1 @@
+﻿export class AdaptiveEngine { difficulty: number = 0.5; calculateNext(score: number, prevDifficulty: number): number { const delta = (score - 0.7) * 0.1; return Math.max(0.1, Math.min(1.0, prevDifficulty + delta)); } }
