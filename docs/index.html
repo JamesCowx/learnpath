@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -147,7 +147,7 @@ function QuizDemo() {
               whileHover={selected === null ? { x: 4 } : {}}
               className={`w-full text-left px-4 py-3.5 rounded-xl text-sm transition-all duration-300 cursor-pointer flex items-center gap-3 ${cls}`}>
               <span className={`w-6 h-6 rounded-lg flex items-center justify-center text-[10px] font-bold shrink-0 ${selected === null ? 'bg-white/[0.06]' : isCorrect ? 'bg-green-500/20' : isWrong ? 'bg-red-500/20' : 'bg-white/[0.06]'}`}>
-                {isCorrect ? 'âœ“' : isWrong ? 'âœ—' : String.fromCharCode(65 + i)}
+                {isCorrect ? 'âœ“' : isWrong ? 'âœ--' : String.fromCharCode(65 + i)}
               </span>
               {opt}
             </motion.button>
